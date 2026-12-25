@@ -1,2 +1,2 @@
-# JS-TS-Learning
-My Learning Progress of Javascript and Typescript
+# Python-Learning
+My Learning Progress in Python
